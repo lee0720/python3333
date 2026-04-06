@@ -1,0 +1,90 @@
+timestamp,log_id,severity,mitre,src_ip,message
+2026-04-04 21:57:08,0001,INFO,—,10.0.0.175,MAINT window: patch agent heartbeat from 10.0.0.175
+2026-04-04 21:57:09,0002,LOW,T1110,10.0.0.11,AUTH failed user=root src=10.0.0.11 attempt=2/5
+2026-04-04 21:57:10,0003,HIGH,T1190,203.0.113.19,WAF block SQLi pattern in /api/search from 203.0.113.19 q=' OR 1=1--
+2026-04-04 21:57:12,0004,MEDIUM,T1046,10.0.0.186,IDS scan-like traffic from 10.0.0.186 tag=scheduled_vuln_scan owner=secops
+2026-04-04 21:57:12,0005,INFO,T1078,10.0.0.36,AUTH success user=root src=10.0.0.36 mfa=ok
+2026-04-04 21:57:13,0006,MEDIUM,T1046,203.0.113.15,"IDS multiple SYN to ports [109, 994, 189] from 203.0.113.15"
+2026-04-04 21:57:14,0007,MEDIUM,T1046,10.0.0.14,IDS scan-like traffic from 10.0.0.14 tag=scheduled_vuln_scan owner=secops
+2026-04-04 21:57:15,0008,INFO,T1078,10.0.0.188,AUTH success user=jdoe src=10.0.0.188 mfa=ok
+2026-04-04 21:57:16,0009,INFO,T1078,10.0.0.216,AUTH success user=root src=10.0.0.216 mfa=ok
+2026-04-04 21:57:17,0010,MEDIUM,T1046,203.0.113.253,"IDS multiple SYN to ports [68, 817, 158] from 203.0.113.253"
+2026-04-04 21:57:18,0011,INFO,—,10.0.0.102,MAINT window: patch agent heartbeat from 10.0.0.102
+2026-04-04 21:57:19,0012,LOW,T1110,10.0.0.92,AUTH failed user=guest src=10.0.0.92 attempt=1/5
+2026-04-04 21:57:20,0013,CRITICAL,T1071,203.0.113.169,EDR periodic beacon 203.0.113.169:443 every 60s jitter low (possible C2)
+2026-04-04 21:58:13,0001,INFO,T1078,10.0.0.108,AUTH success user=admin src=10.0.0.108 mfa=ok
+2026-04-04 21:58:15,0002,LOW,T1110,10.0.0.217,AUTH failed user=admin src=10.0.0.217 attempt=2/5
+2026-04-04 21:58:16,0003,LOW,T1110,10.0.0.10,AUTH failed user=jdoe src=10.0.0.10 attempt=2/5
+2026-04-04 21:58:17,0004,INFO,T1078,10.0.0.23,AUTH success user=admin src=10.0.0.23 mfa=ok
+2026-04-04 21:58:18,0005,INFO,T1078,10.0.0.187,AUTH success user=app_runtime src=10.0.0.187 mfa=ok
+2026-04-04 21:58:19,0006,CRITICAL,T1071,203.0.113.152,EDR periodic beacon 203.0.113.152:443 every 60s jitter low (possible C2)
+2026-04-04 21:58:20,0007,LOW,T1110,10.0.0.161,AUTH failed user=svc_backup src=10.0.0.161 attempt=2/5
+2026-04-04 21:58:21,0008,MEDIUM,T1046,203.0.113.85,"IDS multiple SYN to ports [325, 802, 251] from 203.0.113.85"
+2026-04-04 21:58:22,0009,MEDIUM,T1567,10.0.0.66,DLP alert user=svc_backup exported 4181 files to USB
+2026-04-04 21:58:23,0010,INFO,T1078,10.0.0.215,AUTH success user=admin src=10.0.0.215 mfa=ok
+2026-04-04 21:58:23,0011,INFO,—,10.0.0.152,MAINT window: patch agent heartbeat from 10.0.0.152
+2026-04-04 21:58:24,0012,MEDIUM,T1567,10.0.0.134,DLP alert user=admin exported 4639 files to USB
+2026-04-04 21:58:25,0013,INFO,T1078,10.0.0.23,AUTH success user=svc_backup src=10.0.0.23 mfa=ok
+2026-04-04 21:58:26,0014,MEDIUM,T1567,10.0.0.121,DLP alert user=jdoe exported 3301 files to USB
+2026-04-04 21:58:27,0015,CRITICAL,T1071,203.0.113.74,EDR periodic beacon 203.0.113.74:443 every 60s jitter low (possible C2)
+2026-04-04 21:58:27,0016,MEDIUM,T1046,203.0.113.84,"IDS multiple SYN to ports [411, 772, 95] from 203.0.113.84"
+2026-04-04 21:58:28,0017,LOW,T1110,10.0.0.52,AUTH failed user=svc_backup src=10.0.0.52 attempt=3/5
+2026-04-04 21:58:29,0018,INFO,—,10.0.0.23,MAINT window: patch agent heartbeat from 10.0.0.23
+2026-04-04 21:58:30,0019,LOW,T1110,10.0.0.43,AUTH failed user=app_runtime src=10.0.0.43 attempt=3/5
+2026-04-04 21:58:31,0020,HIGH,T1190,203.0.113.145,WAF block SQLi pattern in /api/search from 203.0.113.145 q=' OR 1=1--
+2026-04-04 21:58:32,0021,INFO,T1078,10.0.0.79,AUTH success user=admin src=10.0.0.79 mfa=ok
+2026-04-04 21:58:33,0022,MEDIUM,T1046,10.0.0.175,IDS scan-like traffic from 10.0.0.175 tag=scheduled_vuln_scan owner=secops
+2026-04-04 21:58:34,0023,MEDIUM,T1046,10.0.0.134,IDS scan-like traffic from 10.0.0.134 tag=scheduled_vuln_scan owner=secops
+2026-04-04 21:58:35,0024,LOW,T1110,10.0.0.103,AUTH failed user=svc_backup src=10.0.0.103 attempt=1/5
+2026-04-04 21:58:36,0025,MEDIUM,T1046,203.0.113.172,"IDS multiple SYN to ports [48, 444, 46] from 203.0.113.172"
+2026-04-04 21:58:38,0026,INFO,T1078,10.0.0.2,AUTH success user=app_runtime src=10.0.0.2 mfa=ok
+2026-04-04 21:58:38,0027,LOW,T1110,10.0.0.154,AUTH failed user=svc_backup src=10.0.0.154 attempt=1/5
+2026-04-04 21:58:40,0028,INFO,T1078,10.0.0.59,AUTH success user=jdoe src=10.0.0.59 mfa=ok
+2026-04-04 21:58:41,0029,INFO,—,10.0.0.105,MAINT window: patch agent heartbeat from 10.0.0.105
+2026-04-04 21:58:42,0030,LOW,T1110,10.0.0.57,AUTH failed user=guest src=10.0.0.57 attempt=1/5
+2026-04-04 21:58:44,0031,MEDIUM,T1046,203.0.113.162,"IDS multiple SYN to ports [274, 820, 506] from 203.0.113.162"
+2026-04-04 21:58:45,0032,MEDIUM,T1046,203.0.113.94,"IDS multiple SYN to ports [601, 423, 146] from 203.0.113.94"
+2026-04-04 21:58:46,0033,INFO,T1078,10.0.0.169,AUTH success user=app_runtime src=10.0.0.169 mfa=ok
+2026-04-04 21:58:47,0034,LOW,T1110,10.0.0.141,AUTH failed user=guest src=10.0.0.141 attempt=1/5
+2026-04-04 21:58:47,0035,LOW,T1110,10.0.0.115,AUTH failed user=jdoe src=10.0.0.115 attempt=2/5
+2026-04-04 21:58:48,0036,CRITICAL,T1071,203.0.113.239,EDR periodic beacon 203.0.113.239:443 every 60s jitter low (possible C2)
+2026-04-04 21:58:49,0037,INFO,—,10.0.0.8,MAINT window: patch agent heartbeat from 10.0.0.8
+2026-04-04 21:58:50,0038,INFO,T1078,10.0.0.87,AUTH success user=root src=10.0.0.87 mfa=ok
+2026-04-04 21:58:51,0039,HIGH,T1190,203.0.113.46,WAF block SQLi pattern in /api/search from 203.0.113.46 q=' OR 1=1--
+2026-04-04 21:58:52,0040,INFO,T1078,10.0.0.71,AUTH success user=svc_backup src=10.0.0.71 mfa=ok
+2026-04-04 22:10:59,0001,INFO,T1078,10.0.0.86,AUTH success user=guest src=10.0.0.86 mfa=ok
+2026-04-04 22:11:00,0002,INFO,T1078,10.0.0.188,AUTH success user=admin src=10.0.0.188 mfa=ok
+2026-04-04 22:11:01,0003,MEDIUM,T1567,10.0.0.154,DLP alert user=root exported 2529 files to USB
+2026-04-04 22:11:02,0004,LOW,T1110,10.0.0.164,AUTH failed user=svc_backup src=10.0.0.164 attempt=1/5
+2026-04-04 22:11:03,0005,MEDIUM,T1567,10.0.0.64,DLP alert user=root exported 2717 files to USB
+2026-04-04 22:11:04,0006,INFO,—,10.0.0.130,MAINT window: patch agent heartbeat from 10.0.0.130
+2026-04-04 22:11:06,0007,INFO,—,10.0.0.67,MAINT window: patch agent heartbeat from 10.0.0.67
+2026-04-04 22:11:06,0008,INFO,T1078,10.0.0.194,AUTH success user=svc_backup src=10.0.0.194 mfa=ok
+2026-04-04 22:11:07,0009,HIGH,T1190,203.0.113.20,WAF block SQLi pattern in /api/search from 203.0.113.20 q=' OR 1=1--
+2026-04-04 22:11:08,0010,INFO,T1078,10.0.0.102,AUTH success user=admin src=10.0.0.102 mfa=ok
+2026-04-04 22:11:09,0011,MEDIUM,T1567,10.0.0.204,DLP alert user=svc_backup exported 994 files to USB
+2026-04-04 22:11:10,0012,MEDIUM,T1046,10.0.0.151,IDS scan-like traffic from 10.0.0.151 tag=scheduled_vuln_scan owner=secops
+2026-04-04 22:11:11,0013,HIGH,T1190,203.0.113.227,WAF block SQLi pattern in /api/search from 203.0.113.227 q=' OR 1=1--
+2026-04-04 22:11:12,0014,INFO,T1078,10.0.0.47,AUTH success user=admin src=10.0.0.47 mfa=ok
+2026-04-04 22:11:13,0015,INFO,T1078,10.0.0.76,AUTH success user=guest src=10.0.0.76 mfa=ok
+2026-04-04 22:11:14,0016,INFO,T1078,10.0.0.119,AUTH success user=app_runtime src=10.0.0.119 mfa=ok
+2026-04-04 22:11:15,0017,INFO,T1078,10.0.0.92,AUTH success user=admin src=10.0.0.92 mfa=ok
+2026-04-04 22:11:17,0018,INFO,T1078,10.0.0.6,AUTH success user=svc_backup src=10.0.0.6 mfa=ok
+2026-04-04 22:11:18,0019,INFO,T1078,10.0.0.21,AUTH success user=guest src=10.0.0.21 mfa=ok
+2026-04-04 22:11:19,0020,INFO,T1078,10.0.0.52,AUTH success user=guest src=10.0.0.52 mfa=ok
+2026-04-06 09:19:11,0001,HIGH,T1190,203.0.113.20,WAF block SQLi pattern in /api/search from 203.0.113.20 q=' OR 1=1--
+2026-04-06 09:19:12,0002,LOW,T1110,10.0.0.206,AUTH failed user=app_runtime src=10.0.0.206 attempt=3/5
+2026-04-06 09:19:13,0003,MEDIUM,T1046,10.0.0.73,IDS scan-like traffic from 10.0.0.73 tag=scheduled_vuln_scan owner=secops
+2026-04-06 09:19:14,0004,INFO,T1078,10.0.0.50,AUTH success user=guest src=10.0.0.50 mfa=ok
+2026-04-06 09:19:14,0005,INFO,—,10.0.0.136,MAINT window: patch agent heartbeat from 10.0.0.136
+2026-04-06 09:19:15,0006,INFO,T1078,10.0.0.191,AUTH success user=guest src=10.0.0.191 mfa=ok
+2026-04-06 09:19:16,0007,MEDIUM,T1046,10.0.0.131,IDS scan-like traffic from 10.0.0.131 tag=scheduled_vuln_scan owner=secops
+2026-04-06 09:19:17,0008,LOW,T1110,10.0.0.215,AUTH failed user=jdoe src=10.0.0.215 attempt=1/5
+2026-04-06 09:19:19,0009,INFO,T1078,10.0.0.22,AUTH success user=svc_backup src=10.0.0.22 mfa=ok
+2026-04-06 09:19:20,0010,INFO,T1078,10.0.0.60,AUTH success user=guest src=10.0.0.60 mfa=ok
+2026-04-06 09:19:21,0011,MEDIUM,T1046,203.0.113.88,"IDS multiple SYN to ports [712, 98, 235] from 203.0.113.88"
+2026-04-06 09:19:21,0012,MEDIUM,T1046,203.0.113.186,"IDS multiple SYN to ports [783, 571, 624] from 203.0.113.186"
+2026-04-06 09:19:22,0013,INFO,T1078,10.0.0.9,AUTH success user=admin src=10.0.0.9 mfa=ok
+2026-04-06 09:19:23,0014,MEDIUM,T1567,10.0.0.174,DLP alert user=svc_backup exported 4867 files to USB
+2026-04-06 09:19:24,0015,INFO,T1078,10.0.0.67,AUTH success user=svc_backup src=10.0.0.67 mfa=ok
+2026-04-06 09:19:25,0016,INFO,—,10.0.0.126,MAINT window: patch agent heartbeat from 10.0.0.126
